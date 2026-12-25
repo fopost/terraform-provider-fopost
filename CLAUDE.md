@@ -7,7 +7,7 @@ Guidance for Claude Code (claude.ai/code) when working in this repository.
 `terraform-provider-fopost` — the official Terraform provider for
 [FoPost](https://fopost.com), published to the Terraform Registry as `fopost/fopost`. It is
 built on **terraform-plugin-framework v1.x** (not the legacy SDKv2) and is a *consumer* of
-the official Go SDK, `github.com/fopost/fopost-go`. Version `0.2.0`.
+the official Go SDK, `github.com/fopost/fopost-go`. Version `0.2.1`.
 
 The provider owns schemas, plan behaviour, state, and diagnostics. **It owns no transport.**
 HTTP, authentication headers, retries, backoff, `Retry-After`, envelope unwrapping, and
@@ -157,7 +157,7 @@ choice — lowering it means pinning an old plugin-framework release. Let `go mo
 ## Parent Dependency
 
 `github.com/fopost/fopost-go` is resolved from the Go module proxy and pinned to its tagged
-release (`v0.3.0`). Bump the pin with `go get github.com/fopost/fopost-go@v<version> && go mod tidy`.
+release (`v0.5.0`). Bump the pin with `go get github.com/fopost/fopost-go@v<version> && go mod tidy`.
 
 ## Conventions
 
